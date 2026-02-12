@@ -1,0 +1,13 @@
+{
+    "users": {
+        "ID": "int",
+        "name": "str",
+        "age": "int",
+        "is_active": "bool"
+    },
+    "ch": {
+        "ID": "int",
+        "id": "int",
+        "sm": "int"
+    }
+}
